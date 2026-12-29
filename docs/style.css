@@ -1,0 +1,42 @@
+@font-face { font-family: "Lilita One"; src: url(fonts/lilita-one-400.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Albert Sans"; font-weight: 500; src: url(fonts/albert-sans-500.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Albert Sans"; font-weight: 800; src: url(fonts/albert-sans-800.woff2) format("woff2"); font-display: swap; }
+
+:root { --ink: #0a333e; --aqua: #c4e9ee; --yellow: #f8cb1c; }
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--aqua); color: var(--ink); font: 500 1.125rem/1.55 "Albert Sans", sans-serif; }
+h1, h2 { font-family: "Lilita One", sans-serif; font-weight: 400; line-height: 1; text-wrap: balance; }
+h1 { font-size: clamp(3.2rem, 6.4vw, 6rem); }
+h2 { font-size: clamp(2rem, 3.6vw, 3rem); margin-bottom: 1.4rem; }
+p { max-width: 40rem; text-wrap: pretty; }
+p + p { margin-top: 1rem; }
+a { color: inherit; text-underline-offset: .18em; text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+img { display: block; max-width: 100%; height: auto; }
+
+header { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); min-height: min(100vh, 56rem); background: var(--yellow); }
+header img { width: 100%; height: 100%; object-fit: cover; }
+.say { padding: 3rem clamp(1.5rem, 4vw, 4rem); align-self: center; }
+.say h1 { margin-bottom: 1.8rem; }
+.go { display: inline-block; margin-top: 1.8rem; padding: .7rem 1.4rem; background: var(--ink); color: #fff; font-weight: 800; text-decoration: none; }
+.go:hover { background: #14596b; }
+
+main { max-width: 78rem; margin: 0 auto; padding: 0 clamp(1.5rem, 4vw, 4rem); }
+section { padding-top: clamp(3.5rem, 8vw, 6.5rem); }
+.turns { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1.4rem; }
+.blocks { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2rem 1rem; margin-bottom: 2.4rem; }
+.blocks a { display: block; padding: .5rem; text-align: center; font-weight: 800; }
+.blocks span { font-weight: 500; }
+.blocks a:hover { background: var(--ink); color: #fff; }
+
+footer { margin-top: clamp(3.5rem, 8vw, 6.5rem); padding: 2.5rem clamp(1.5rem, 4vw, 4rem); background: var(--ink); color: #fff; }
+footer p { max-width: none; }
+
+@media (max-width: 800px) {
+  header { grid-template-columns: 1fr; min-height: 0; }
+  header img { order: -1; height: auto; }
+  .turns { grid-template-columns: 1fr 1fr; }
+  .blocks { grid-template-columns: 1fr 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

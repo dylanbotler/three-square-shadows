@@ -77,7 +77,7 @@ turns = "\n".join(f'      <img src="pictures/turn{n}.webp" width="600" height="6
   </section>
 </main>
 <footer>
-  <p>Do what you like with the blocks. The <a href="https://github.com/dylanbotler/three-square-shadows">code is on GitHub</a>. More from me at <a href="https://dylanbotler.com">dylanbotler.com</a>.</p>
+  <p>Do what you like with the blocks. The <a href="https://github.com/dylanbotler/three-square-shadows">code is on GitHub</a>. More from me: <a href="https://dylanbotler.com/what-have-you-got/">What Have You Got?</a>.</p>
 </footer>
 </body>
 </html>
